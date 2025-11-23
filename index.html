@@ -1,0 +1,144 @@
+ <!DOCTYPE html>
+ <html lang="fr">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Parisienne&family=Poppins:wght@100;500;700&family=Roboto:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Poppins:wght@100;500;700&family=Roboto:wght@100..900&display=swap');
+   *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      line-height: 1.6;
+   }
+   body{
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #3b82f6);
+      color: #f1f5f9;
+      font-family: "Cormorant Garamond", serif;
+   }
+   .titre-principal{
+      font-family: "Great Vibes", cursive; 
+      font-size: 50px;
+      color: white;
+      padding: 20px 45px;
+      text-align: center;
+      border: double 4px rgba(255, 255, 255, 0.8);
+      border-radius: 40px;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.2),
+        rgba(255, 255, 255, 0.05)
+    );
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(6px);
+      width: fit-content;
+      margin: 50px auto;
+   } 
+   .introduction{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 60px auto;
+      padding:20px ;
+   }
+   .intro-image img{
+      width: 430px;
+      height: auto;
+      border-radius: 20px;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(255,255,255,0.25);
+   }
+   .intro-contenu{
+      max-width: 600px;
+      padding: 20px;
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(4px);
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.18);
+   }
+   .contenu-p{
+      font-size: 19px;
+      line-height: 1.9;
+      margin-bottom: 20px;
+   }
+   .title{
+      font-family: "Parisienne", cursive;
+      font-weight: bold;
+      font-size: 35px;
+   }
+   .btn-decouverte{
+      font-family: "Great Vibes", cursive; 
+      padding: 12px 28px;
+      font-size: 30px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #3b82f6, #1e3a8a);
+      color: white;
+      box-shadow: 0 0 15px rgba(255,255,255,0.4);
+      transition: 0.3s;
+   }
+   .btn-decouverte:hover{
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255,255,255,0.6)
+   }
+   .sloggan{
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      margin-top: 20px;
+      opacity: 0.9;
+      font-family: "Great Vibes", cursive;
+
+   }
+   .pied-de-page{
+      text-align: center;
+      font-size: 20px;
+      line-height: 1.8px;
+      margin-top: 60px;
+      padding: 25px 20px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(4px);
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      
+   }
+   .pied-de-page a{
+      display: inline-block;
+      margin-top: 10px;
+      padding: 6px 12px;
+      text-decoration: none;
+      color: #93c5fd;
+       font-weight: bold;
+       border-radius: 8px;
+       transition: 0.3s ease;
+
+   }
+ </style>
+
+ <body>
+   <header>
+      <h1 class="titre-principal">Élection du Meilleur Projet Étudiant - Informatique Industrielle </h1>
+   </header>
+    <main class="introduction">
+      <div class="intro-image">
+         <img src="image1.jpg" alt="Informatique Industrielle">
+      </div>
+      <div class="intro-contenu">
+         <p class="contenu-p">Après avoir exploré l'ensemble des projets, témoins du talent et de l'ingéniosité de nos étudiants, vous êtes invités à élire celui qui, par son excellence et son originilité, mérite le prestigieux titre de <span class="title">Meilleur Projet Étudiant 2025 - Informatique Industrielle</span>. </p>
+    <a href="projets.html"><button class="btn-decouverte"> Découvrez les projets et votez </button></a>
+    <p class="sloggan"><em>L'innovation au service de l'avenir</em> </p>
+      </div>
+    </main>
+    <footer class="pied-de-page">
+      <p>@2025. Institut Nationale Supérieur de Technologie Industrielle - Département de Génie Électrique et Industielle </p>
+      <p>Projets réalisés par la promotion 2025</p>
+      <a href="index.html">Retour à la page d'acccueil</a>
+    </footer>
+ </body>
+ </html>
